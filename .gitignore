@@ -1,0 +1,4 @@
+tests/test_autotouch
+*.exe
+nimcache/
+.DS_Store
